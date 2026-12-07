@@ -1,0 +1,3 @@
+1) أنشئ مستودع GitHub وارفع محتويات هذا المجلد.
+2) افتح Actions ثم Build Android APK ثم Run workflow.
+3) نزّل Motarjem-debug-apk من Artifacts وثبّت APK على الهاتف.
